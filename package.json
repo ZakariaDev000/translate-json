@@ -1,0 +1,26 @@
+{
+  "name": "translate-json",
+  "version": "1.0.0",
+  "description": "Translate i18n JSON files to multiple languages. Keeps structure, translates values.",
+  "main": "dist/index.js",
+  "bin": {
+    "translate-json": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "i18n",
+    "translate",
+    "json",
+    "localization",
+    "internationalization"
+  ],
+  "author": "Zakaria Kone",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^6.0.2"
+  }
+}
